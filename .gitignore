@@ -1,0 +1,20 @@
+# Secrets & Configuration
+application.properties
+.env
+
+# Java / Maven build files
+target/
+*.class
+*.jar
+.mtj.tmp/
+
+# Node / React dependencies
+node_modules/
+dist/
+build/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.DS_Store
